@@ -15,3 +15,122 @@ footer {
   color: white;
   background-color: #00a2c6;
 }
+
+/* Type, Class, and ID selector */
+/* Type: only the name of HTML tag */
+/* Class: .class_name */
+/* ID: #element id (only 1 per html file) */
+
+/* Group Selector (use ,) */
+/* ex: */
+.class1, .class2, #thatOneElement {
+  color: blueviolet;
+}
+
+/* attribute selector, the attribute with value, and the syntax to filter them */
+/* <a> element yang menerapkan href attribute */
+/* a[href] {
+  color: blue;
+} */
+
+/* <a> element yang menerapkan nilai pada href dengan awalan "#" */
+/* a[href^='#'] {
+  background-color: gold;
+} */
+
+/* <a> element yang menerapkan nilai pada href yang mengandung teks "example" */
+/* a[href*='example'] {
+  background-color: silver;
+} */
+
+/* <a> element yang menerapkan nilai pada href yang mengandung teks "insensitive" tidak mementingkan huruf kapital*/
+/* a[href*='insensitive' i] {
+  color: cyan;
+} */
+
+/* <a> element yang menerapkan nilai pada href dengan akhiran ".org" */
+/* a[href$='.org'] {
+  color: red;
+} */
+
+
+/* global selector */
+/* Menargetkan seluruh tipe elemen */
+/* * {
+  color: green;
+} */
+
+/* Menargetkan seluruh tipe elemen yang mengandung nilai "en" pada atribut lang */
+/* *[lang^='en'] {
+  font-style: italic;
+} */
+
+/* Menargetkan seluruh tipe elemen yang memiliki nilai "warning" pada atribut class */
+/* *.warning {
+  color: red;
+} */
+
+/* Menargetkan seluruh tipe elemen yang memiliki nilai "content" pada atribut id */
+/* *#content {
+  border: 1px solid blue;
+  padding: 20px;
+} */
+
+/* Combinator */
+/* Siblings */
+/* Adjascent (+); tepat bersebelahan, diterapkan di selector sebelah kanan
+div + p {
+  background-color: yellow;
+} */
+/* General (~); tidak harus tepat bersebelahan, diterapkan di selector sebelah kanan
+div ~ p {
+  background-color: yellow;
+} */
+/* Children; "anak kandung"; 
+div > p {
+  background-color: yellow;
+} */
+/* Descendant; "keturunan";
+div p {
+  background-color: yellow;
+} */
+
+
+
+/* pseudo selector */
+/* Pseudo-Class Selector */
+/* rule akan diterapkan pada sebuah tautan yang belum pernah dikunjungi */
+/* a:link {
+   color: red;
+} */
+
+/* rule akan diterapkan pada sebuah tautan yang sudah pernah dikunjungi */
+/* a:visited {
+   color: green;
+} */
+
+/* rule akan diterapkan pada sebuah tautan ketika diarahkan dengan kursor */
+/* a:hover {
+   color: pink;
+} */
+
+/* rule akan diterapkan pada sebuah tautan ketika ditekan */
+/* a:active {
+   color:orange;
+} */
+
+
+/* Pseudo-Attribute Selector */
+/* blockquote::before,
+blockquote::after {
+  content: '"';
+  font-size: 24px;
+  font-style: italic;
+  font-weight: bold;
+} */
+/* Rule styling akan diterapkan pada karakter pertama di sebuah paragraf */
+/* p::first-letter {
+  font-size: 32px;
+  font-weight: bold;
+  color: saddlebrown;
+} */
