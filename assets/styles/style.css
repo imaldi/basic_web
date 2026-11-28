@@ -1,11 +1,11 @@
 body {
-  font-family: sans-serif;
+  font-family: "Quicksand", sans-serif;
 }
 
 h2 {
   color: #00a2c6;
 }
- 
+
 h3 {
   color: #00a2c6;
 }
@@ -16,6 +16,25 @@ footer {
   background-color: #00a2c6;
 }
 
+/* .bandung {
+  margin-right: auto;
+  margin-left: auto;
+} */
+
+nav a {
+  font-size: 18px;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+nav a:hover {
+  font-weight: bold;
+}
+
+.profile header {
+  text-align: center;
+}
+
 /* Type, Class, and ID selector */
 /* Type: only the name of HTML tag */
 /* Class: .class_name */
@@ -23,7 +42,9 @@ footer {
 
 /* Group Selector (use ,) */
 /* ex: */
-.class1, .class2, #thatOneElement {
+.class1,
+.class2,
+#thatOneElement {
   color: blueviolet;
 }
 
@@ -52,7 +73,6 @@ footer {
 /* a[href$='.org'] {
   color: red;
 } */
-
 
 /* global selector */
 /* Menargetkan seluruh tipe elemen */
@@ -95,8 +115,6 @@ div p {
   background-color: yellow;
 } */
 
-
-
 /* pseudo selector */
 /* Pseudo-Class Selector */
 /* rule akan diterapkan pada sebuah tautan yang belum pernah dikunjungi */
@@ -118,7 +136,6 @@ div p {
 /* a:active {
    color:orange;
 } */
-
 
 /* Pseudo-Attribute Selector */
 /* blockquote::before,
