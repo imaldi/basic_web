@@ -10,6 +10,12 @@ h3 {
   color: #00a2c6;
 }
 
+li {
+  display: inline;
+
+  margin-left: 5px;
+}
+
 footer {
   padding: 20px;
   color: white;
@@ -35,6 +41,17 @@ nav a:hover {
   text-align: center;
 }
 
+.featured-image {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.profile img {
+  width: 200px;
+}
+
 /* Type, Class, and ID selector */
 /* Type: only the name of HTML tag */
 /* Class: .class_name */
@@ -42,11 +59,11 @@ nav a:hover {
 
 /* Group Selector (use ,) */
 /* ex: */
-.class1,
+/* .class1,
 .class2,
 #thatOneElement {
   color: blueviolet;
-}
+} */
 
 /* attribute selector, the attribute with value, and the syntax to filter them */
 /* <a> element yang menerapkan href attribute */
