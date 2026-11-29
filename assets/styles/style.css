@@ -27,11 +27,6 @@ body {
   padding: 0;
 }
 
-main {
-  overflow: auto;
-  padding: 20px;
-}
-
 h2 {
   color: #00a2c6;
 }
@@ -40,10 +35,26 @@ h3 {
   color: #00a2c6;
 }
 
-li {
+nav li {
   display: inline;
   list-style-type: none;
   margin-right: 20px;
+}
+nav {
+  background-color: #00a2c6;
+  padding: 5px;
+
+  position: sticky;
+  top: 0;
+}
+
+header {
+  display: inline;
+}
+
+main {
+  overflow: auto;
+  padding: 20px;
 }
 
 footer {
@@ -99,10 +110,6 @@ nav a:hover {
   color: white;
 }
 
-nav {
-  background-color: #00a2c6;
-  padding: 5px;
-}
 /* Type, Class, and ID selector */
 /* Type: only the name of HTML tag */
 /* Class: .class_name */
